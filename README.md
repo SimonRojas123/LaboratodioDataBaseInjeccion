@@ -20,54 +20,82 @@ python-dotenv	Carga de configuración desde .env
 certifi	Certificados CA usados en la conexión TLS de MongoDB
 MongoDB for VS Code	Ejecución de consultas y agregaciones en Playgrounds
 
+## Arquitectura del sistema
 
-Arquitectura
-PostgreSQL (AWS RDS)
-    ├── public.puntos_limpios
-    └── public.retiros
-           │
-           ▼
-     Python — etls.py
-     1. Extracción (SELECT)
-     2. Transformación
-     3. Validación
-     4. Índices únicos y carga upsert
-     5. Conciliación de conteos
-           │
-           ▼
-MongoDB Atlas — puntos_limpios_db
-    ├── puntos_limpios
-    └── retiros
-Estructura del repositorio
-La siguiente estructura reproduce los archivos principales presentes en la rama main al momento de preparar este README:
-LaboratodioDataBaseInjeccion/
-├── .env.example
-├── .gitignore
-├── 01_modelo_y_sql.sql
-├── README.md
-├── actualizar_retiro.py
-├── conexion.py
-├── conexion_mongo.py
-├── consultas_sql.py
-├── crear_tablas.py
-├── crear_usuario.py
-├── data/
-│   ├── puntos_limpios.csv
-│   └── retiros.csv
-├── etls.py
-├── generar_datos.py
-├── importar_datos.py
-├── insertar_retiro.py
-├── logs/
-│   └── etl.log
-├── prueba_check.py
-├── prueba_fk.py
-├── prueba_mongo.py
-├── requirements.txt
-├── verificar_datos.py
-├── verificar_restricciones.py
-└── verificar_usuario.py
-Scripts principales
+### 1. PostgreSQL (AWS RDS)
+
+Base de datos de origen: puntos_limpios_db
+
+Tablas:
+- public.puntos_limpios
+- public.retiros
+
+### 2. Python (Proceso ETL)
+
+Archivo principal: etls.py
+
+Etapas del proceso:
+- Extracción de datos mediante SELECT.
+- Transformación de datos.
+- Validación de registros.
+- Creación de índices únicos.
+- Carga mediante bulk_write y upsert.
+- Conciliación de conteos.
+
+### 3. MongoDB Atlas
+
+Base de datos de destino: puntos_limpios_db
+
+Colecciones:
+- puntos_limpios
+- retiros
+
+## Estructura del repositorio
+
+### Archivos de configuración
+
+- README.md
+- .env.example
+- .gitignore
+- requirements.txt
+
+### Creación y población de la base de datos
+
+- 01_modelo_y_sql.sql
+- crear_tablas.py
+- generar_datos.py
+- importar_datos.py
+
+### Conexiones y proceso ETL
+
+- conexion.py
+- conexion_mongo.py
+- etls.py
+
+### Seguridad y verificación
+
+- crear_usuario.py
+- verificar_usuario.py
+- verificar_datos.py
+- verificar_restricciones.py
+
+### Consultas y pruebas
+
+- consultas_sql.py
+- actualizar_retiro.py
+- insertar_retiro.py
+- prueba_check.py
+- prueba_fk.py
+- prueba_mongo.py
+
+### Carpeta data/
+
+- puntos_limpios.csv
+- retiros.csv
+
+### Carpeta logs/
+
+- etl.log
 Archivo	Función
 01_modelo_y_sql.sql	Define las tablas y restricciones de PostgreSQL.
 generar_datos.py	Genera datos de prueba en CSV: 30 puntos limpios y 1000 retiros iniciales.
