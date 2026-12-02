@@ -71,3 +71,82 @@
 2026-11-25 22:58:03,290 - INFO - Diferencia retiros: 0
 2026-11-25 22:58:03,291 - INFO - Conteos conciliados correctamente
 2026-11-25 22:58:03,367 - INFO - Proceso ETL finalizado correctamente
+2026-12-01 17:33:39,016 - INFO - Inicio del proceso ETL
+2026-12-01 17:33:41,693 - INFO - Puntos leidos: 30
+2026-12-01 17:33:41,693 - INFO - Retiros leidos: 1000
+2026-12-01 17:33:41,698 - INFO - Puntos transformados: 30
+2026-12-01 17:33:41,698 - INFO - Retiros transformados: 1000
+2026-12-01 17:33:41,704 - INFO - Puntos validos: 30
+2026-12-01 17:33:41,704 - INFO - Puntos rechazados: 0
+2026-12-01 17:33:41,704 - INFO - Retiros validos: 1000
+2026-12-01 17:33:41,705 - INFO - Retiros rechazados: 0
+2026-12-01 17:33:47,104 - INFO - Conexion exitosa a MongoDB Atlas
+2026-12-01 17:33:47,257 - INFO - Indices unicos creados correctamente
+2026-12-01 17:33:50,971 - INFO - Puntos insertados: 0
+2026-12-01 17:33:50,971 - INFO - Puntos coincidentes: 30
+2026-12-01 17:33:50,971 - INFO - Puntos modificados: 0
+2026-12-01 17:33:50,971 - INFO - Retiros insertados: 0
+2026-12-01 17:33:50,971 - INFO - Retiros coincidentes: 1000
+2026-12-01 17:33:50,971 - INFO - Retiros modificados: 0
+2026-12-01 17:33:51,108 - INFO - Total puntos en MongoDB: 30
+2026-12-01 17:33:51,108 - INFO - Total retiros en MongoDB: 1000
+2026-12-01 17:33:51,108 - INFO - Diferencia puntos: 0
+2026-12-01 17:33:51,108 - INFO - Diferencia retiros: 0
+2026-12-01 17:33:51,108 - INFO - Conteos conciliados correctamente
+2026-12-01 17:33:51,176 - INFO - Proceso ETL finalizado correctamente
+2026-12-01 17:35:56,124 - INFO - Inicio del proceso ETL
+2026-12-01 17:35:59,144 - INFO - Puntos leidos: 30
+2026-12-01 17:35:59,144 - INFO - Retiros leidos: 1000
+2026-12-01 17:35:59,149 - INFO - Puntos transformados: 30
+2026-12-01 17:35:59,149 - INFO - Retiros transformados: 1000
+2026-12-01 17:35:59,155 - INFO - Puntos validos: 30
+2026-12-01 17:35:59,155 - INFO - Puntos rechazados: 0
+2026-12-01 17:35:59,155 - INFO - Retiros validos: 1000
+2026-12-01 17:35:59,155 - INFO - Retiros rechazados: 0
+2026-12-01 17:36:04,325 - INFO - Conexion exitosa a MongoDB Atlas
+2026-12-01 17:36:04,528 - INFO - Indices unicos creados correctamente
+2026-12-01 17:36:08,192 - INFO - Puntos insertados: 0
+2026-12-01 17:36:08,193 - INFO - Puntos coincidentes: 30
+2026-12-01 17:36:08,193 - INFO - Puntos modificados: 0
+2026-12-01 17:36:08,193 - INFO - Retiros insertados: 0
+2026-12-01 17:36:08,193 - INFO - Retiros coincidentes: 1000
+2026-12-01 17:36:08,193 - INFO - Retiros modificados: 0
+2026-12-01 17:36:08,316 - INFO - Total puntos en MongoDB: 30
+2026-12-01 17:36:08,316 - INFO - Total retiros en MongoDB: 1000
+2026-12-01 17:36:08,316 - INFO - Diferencia puntos: 0
+2026-12-01 17:36:08,316 - INFO - Diferencia retiros: 0
+2026-12-01 17:36:08,316 - INFO - Conteos conciliados correctamente
+2026-12-01 17:36:08,380 - INFO - Proceso ETL finalizado correctamente
+2026-12-01 17:54:48,568 - INFO - Inicio del proceso ETL
+2026-12-01 17:54:50,714 - INFO - Puntos leidos: 30
+2026-12-01 17:54:50,714 - INFO - Retiros leidos: 1001
+2026-12-01 17:54:50,721 - INFO - Puntos transformados: 30
+2026-12-01 17:54:50,721 - INFO - Retiros transformados: 1001
+2026-12-01 17:54:50,733 - INFO - Puntos validos: 30
+2026-12-01 17:54:50,733 - INFO - Puntos rechazados: 0
+2026-12-01 17:54:50,733 - INFO - Retiros validos: 1001
+2026-12-01 17:54:50,733 - INFO - Retiros rechazados: 0
+2026-12-01 17:54:56,041 - INFO - Conexion exitosa a MongoDB Atlas
+2026-12-01 17:54:56,187 - INFO - Indices unicos creados correctamente
+2026-12-01 17:54:56,849 - INFO - Puntos insertados: 0
+2026-12-01 17:54:56,849 - INFO - Puntos coincidentes: 30
+2026-12-01 17:54:56,849 - INFO - Puntos modificados: 0
+2026-12-01 17:54:56,850 - INFO - Retiros insertados: 1
+2026-12-01 17:54:56,850 - INFO - Retiros coincidentes: 1000
+2026-12-01 17:54:56,850 - INFO - Retiros modificados: 1
+2026-12-01 17:54:58,592 - INFO - Total puntos en MongoDB: 30
+2026-12-01 17:54:58,592 - INFO - Total retiros en MongoDB: 1001
+2026-12-01 17:54:58,592 - INFO - Diferencia puntos: 0
+2026-12-01 17:54:58,593 - INFO - Diferencia retiros: 0
+2026-12-01 17:54:58,593 - INFO - Conteos conciliados correctamente
+2026-12-01 17:54:58,658 - INFO - Proceso ETL finalizado correctamente
+2026-12-01 18:44:16,719 - INFO - Inicio del proceso ETL
+2026-12-01 18:44:19,082 - INFO - Puntos leidos: 30
+2026-12-01 18:44:19,082 - INFO - Retiros leidos: 1001
+2026-12-01 18:44:19,088 - INFO - Puntos transformados: 30
+2026-12-01 18:44:19,088 - INFO - Retiros transformados: 1001
+2026-12-01 18:44:19,094 - INFO - Puntos validos: 30
+2026-12-01 18:44:19,094 - INFO - Puntos rechazados: 0
+2026-12-01 18:44:19,094 - INFO - Retiros validos: 1001
+2026-12-01 18:44:19,094 - INFO - Retiros rechazados: 0
+2026-12-01 18:44:49,618 - ERROR - Error durante el proceso ETL: ServerSelectionTimeoutError
